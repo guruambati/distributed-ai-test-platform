@@ -1,0 +1,14 @@
+{
+  "suite_name": "AI System Validation",
+  "worker_count": 4,
+  "started_at": "2025-01-15T10:00:00",
+  "finished_at": "2025-01-15T10:00:08",
+  "summary": {"total": 10, "passed": 7, "failed": 1, "flaky": 2, "errors": 0},
+  "results": [
+    {"test_name": "model_responds",        "status": "PASS",  "pass_rate": 1.0,  "mean_duration_ms": 51.2},
+    {"test_name": "latency_under_500ms",   "status": "PASS",  "pass_rate": 1.0,  "mean_duration_ms": 201.3},
+    {"test_name": "no_hallucination_basic","status": "FLAKY", "pass_rate": 0.6,  "mean_duration_ms": 112.4},
+    {"test_name": "json_output_valid",     "status": "FLAKY", "pass_rate": 0.75, "mean_duration_ms": 47.1},
+    {"test_name": "concurrent_stability",  "status": "PASS",  "pass_rate": 1.0,  "mean_duration_ms": 88.3}
+  ]
+}

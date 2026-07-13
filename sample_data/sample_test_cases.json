@@ -1,0 +1,12 @@
+{
+  "test_cases": [
+    {"name": "model_responds",         "tags": ["core","smoke"],    "retries": 3, "timeout_seconds": 30},
+    {"name": "latency_under_500ms",    "tags": ["perf","sla"],     "retries": 3, "timeout_seconds": 10},
+    {"name": "token_limit_respected",  "tags": ["core"],           "retries": 3, "timeout_seconds": 30},
+    {"name": "no_hallucination_basic", "tags": ["quality","eval"], "retries": 5, "timeout_seconds": 60},
+    {"name": "streaming_ttfb",         "tags": ["streaming"],      "retries": 3, "timeout_seconds": 10},
+    {"name": "concurrent_stability",   "tags": ["perf","load"],    "retries": 3, "timeout_seconds": 30},
+    {"name": "json_output_valid",      "tags": ["format","eval"],  "retries": 4, "timeout_seconds": 30},
+    {"name": "context_retention",      "tags": ["quality","multi"],"retries": 4, "timeout_seconds": 60}
+  ]
+}
